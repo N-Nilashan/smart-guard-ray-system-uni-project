@@ -1,0 +1,473 @@
+[00:01:00.641] Server  LOG     ✓ Ready in 29.6s
+[00:01:03.722] Server  LOG     ○ Compiling / ...
+[00:01:13.550] Server  ERROR   ⨯ ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+
+
+[00:01:16.564] Server  LOG     ○ Compiling /_error ...
+[00:01:20.296] Browser ERROR   uncaughtError: Error: ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+
+
+[00:01:22.134] Browser ERROR   ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+[00:01:22.134] Browser ERROR   ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+[00:01:59.032] Server  ERROR   ⨯ ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+
+
+[00:01:59.304] Browser ERROR   uncaughtError: Error: ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+
+
+[00:01:59.489] Browser ERROR   ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+[00:01:59.489] Browser ERROR   ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+[00:01:59.489] Browser ERROR   ./app/globals.css
+Error evaluating Node.js code
+CssSyntaxError: tailwindcss: E:\SLIIT\proj_web_dashboard\Smart_guard_system\app\globals.css:1:1: Cannot apply unknown utility class `font-inter`
+    [at Input.error (turbopack:///[project]/node_modules/postcss/lib/input.js:135:16)]
+    [at Root.error (turbopack:///[project]/node_modules/postcss/lib/node.js:146:32)]
+    [at Object.Once (E:\SLIIT\proj_web_dashboard\Smart_guard_system\node_modules\@tailwindcss\postcss\dist\index.js:10:6911)]
+    [at async LazyResult.runAsync (turbopack:///[project]/node_modules/postcss/lib/lazy-result.js:293:11)]
+    [at async transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:34)]
+    [at async run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:23)]
+
+Import trace:
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+[00:02:33.587] Server  LOG     ✓ Compiled in 7.7s
+[00:02:35.338] Server  ERROR   React does not recognize the `whileHover` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `whilehover` instead. If you accidentally passed it from a parent component, remove it from the DOM element.
+[00:02:35.841] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:37.193] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileHover whilehover
+[00:02:37.194] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:37.194] Browser LOG     📋 Previous: {"distance":999,"initialized":false,"laser":0}
+[00:02:37.194] Browser LOG     🔄 First fetch - initializing thresholds
+[00:02:40.133] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:40.133] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:42.136] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:42.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:44.136] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:44.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:46.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:46.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:48.125] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:48.125] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:50.126] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:50.126] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:52.135] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:52.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:54.133] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:54.133] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:56.135] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:56.135] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:02:58.133] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:02:58.133] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:00.136] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:00.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:02.131] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:02.132] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:04.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:04.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:06.126] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:06.126] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:08.130] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:08.130] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:10.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:10.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:12.126] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:12.126] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:14.134] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:14.134] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:16.125] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:16.125] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:18.127] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:18.127] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:20.137] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:20.137] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:22.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:22.124] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:24.130] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:24.130] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:26.137] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:26.137] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:28.134] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:28.134] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:30.132] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:30.132] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:32.130] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:32.131] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:34.127] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:34.127] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:36.111] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:36.111] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:37.028] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:37.028] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:38.819] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:38.819] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:40.802] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:40.802] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:42.711] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:42.979] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileHover whilehover
+[00:03:43.104] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:43.104] Browser LOG     📋 Previous: {"distance":999,"initialized":false,"laser":0}
+[00:03:43.104] Browser LOG     🔄 First fetch - initializing thresholds
+[00:03:46.140] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:46.140] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:47.439] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:47.439] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:50.592] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:50.593] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:52.365] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:52.365] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:56.742] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:56.742] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:56.874] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:56.875] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:57.208] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:57.208] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:03:59.366] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:03:59.366] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:01.274] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:01.274] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:03.331] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:03.331] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:06.200] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:06.200] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:07.064] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:07.064] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:09.067] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:09.067] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:11.040] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:11.040] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:13.076] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:13.076] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:15.067] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:15.067] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:17.053] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:17.053] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:19.036] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:19.036] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:21.060] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:21.060] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:23.071] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:23.071] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:25.058] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:25.058] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:27.326] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:27.326] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:29.060] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:29.060] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:31.056] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:31.056] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:33.068] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:33.068] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:35.049] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:35.049] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:37.066] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:37.066] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:39.044] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:39.044] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:41.052] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:41.052] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:43.040] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:43.040] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:45.061] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:45.061] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:47.059] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:47.060] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:49.057] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:49.057] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:51.072] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:51.072] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:53.046] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:53.046] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:55.276] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:55.276] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:57.046] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:57.046] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:04:59.054] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:04:59.054] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:01.051] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:01.051] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:03.029] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:03.029] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:05.244] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:05.244] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:07.047] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:07.047] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:09.065] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:09.065] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:10.616] Server  LOG     ✓ Compiled in 7.1s
+[00:05:10.821] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:10.821] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:13.140] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:13.140] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:16.126] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:16.126] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:18.131] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:18.131] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:20.131] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:20.131] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:21.512] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:21.512] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:22.821] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:22.821] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:25.135] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:25.351] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileHover whilehover
+[00:05:25.457] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:25.457] Browser LOG     📋 Previous: {"distance":999,"initialized":false,"laser":0}
+[00:05:25.457] Browser LOG     🔄 First fetch - initializing thresholds
+[00:05:27.429] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:27.429] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:31.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:31.124] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:33.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:33.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:35.126] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:35.126] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:37.136] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:37.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:39.132] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:39.132] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:41.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:41.124] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:41.872] Server  LOG     ✓ Compiled in 151ms
+[00:05:43.130] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:43.130] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:45.521] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:45.521] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:46.440] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:46.440] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:48.444] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:48.444] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:50.434] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:50.434] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:52.501] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:52.501] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:54.436] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:54.437] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:56.454] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:56.454] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:05:58.458] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:05:58.458] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:00.441] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:00.441] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:02.462] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:02.462] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:04.438] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:04.438] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:08.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:08.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:10.128] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:10.128] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:12.127] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:12.127] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:14.129] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:14.129] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:16.137] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:16.137] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:18.131] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:18.131] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:20.125] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:20.125] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:22.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:22.125] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:24.129] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:24.129] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:26.127] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:26.127] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:28.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:28.124] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:30.139] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:30.139] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:32.134] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:32.134] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:34.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:34.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:36.135] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:36.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:38.132] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:38.132] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:40.131] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:40.132] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:42.136] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:42.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:44.134] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:44.134] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:46.139] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:46.139] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:46.578] Server  LOG     ✓ Compiled in 255ms
+[00:06:47.127] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:47.127] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:50.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:50.124] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:51.073] Server  LOG     ✓ Compiled in 578ms
+[00:06:52.130] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:52.130] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:54.141] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:54.141] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:54.295] Server  LOG     ✓ Compiled in 82ms
+[00:06:55.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:55.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:58.129] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:06:58.129] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:06:59.018] Server  LOG     ✓ Compiled in 77ms
+[00:07:00.134] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:00.134] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:02.138] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:02.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:03.368] Server  LOG     ✓ Compiled in 186ms
+[00:07:04.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:04.124] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:04.124] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:04.124] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:07.140] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:07.140] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:10.247] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:10.247] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:11.199] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:11.199] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:13.131] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:13.131] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:15.131] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:15.131] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:17.136] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:17.136] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:29.360] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:29.360] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:29.857] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:29.857] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:31.843] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:31.843] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:33.852] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:33.852] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:35.802] Browser LOG     ✅ Test notification sent
+[00:07:35.917] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:35.917] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:37.863] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:37.863] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:39.850] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:39.850] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:41.861] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:41.861] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:43.850] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:43.850] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:47.137] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:47.138] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:48.192] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:48.192] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:49.850] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:49.850] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:51.855] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:51.855] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:53.922] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:54.168] Browser ERROR   React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element. whileHover whilehover
+[00:07:54.288] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:54.288] Browser LOG     📋 Previous: {"distance":999,"initialized":false,"laser":0}
+[00:07:54.288] Browser LOG     🔄 First fetch - initializing thresholds
+[00:07:56.219] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:56.219] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:07:58.225] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:07:58.225] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
+[00:08:01.135] Browser LOG     📊 Sensor Data: {"laserBeamBroken":false,"ultrasonicDistance":0}
+[00:08:01.135] Browser LOG     📋 Previous: {"distance":0,"initialized":true,"laser":false}
